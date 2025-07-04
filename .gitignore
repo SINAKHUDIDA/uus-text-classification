@@ -1,0 +1,60 @@
+# Dataset files and folders
+Tagging/dataset/
+Tagging/evaluation_data/
+Tagging/training_data/
+
+# Specific CSV data files (not code files)
+Tagging/models_entries_labeling.csv
+Tagging/models_sentences_labeling.csv
+Tagging/my_entries_labeling.csv
+Tagging/my_sentence_labeling.csv
+
+# Model output directories
+Tagging/sentiment_model/
+Tagging/sentiment_model_entry_level/
+
+# Python virtual environment
+text_classifictaion/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large data files
+*.zip
+# PDFs (documentation might be OK to keep, but large PDFs should be ignored)
+4.pdf
+loneliness.pdf
+pretrained_models_LoRA-Llama.pdf
+
+# Training data CSVs in specific directories
+TextKlassifikation_Prak/Daten/*.csv
