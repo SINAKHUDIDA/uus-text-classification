@@ -77,3 +77,6 @@ pretrained_models_LoRA-Llama.pdf
 # Training data in other directories
 TextKlassifikation_Prak/Daten/*.csv
 TextKlassifikation_Prak/Daten/*.zip
+
+text_classification/
+classification/

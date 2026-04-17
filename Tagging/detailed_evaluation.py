@@ -48,9 +48,9 @@ for i, (train_row, eval_row) in enumerate(zip(train_df.iterrows(), eval_df.iterr
     if i > 0:
         prev_eval_loss = eval_df.iloc[i-1]['eval_loss']
         if eval_data['eval_loss'] < prev_eval_loss:
-            improvement = "📈 Improved!"
+            improvement = "Improved!"
         else:
-            improvement = "📉 Slightly worse"
+            improvement = "Slightly worse"
     
     print(f"Epoch {int(train_data['epoch'])}: Train Loss: {train_data['loss']:.4f} | "
           f"Val Loss: {eval_data['eval_loss']:.4f} {improvement}")
@@ -72,9 +72,9 @@ print(f"Final Validation Loss: {final_loss:.4f}")
 print(f"Total Improvement: {improvement:.4f} ({improvement_pct:.1f}%)")
 
 if improvement > 0:
-    print("✅ Model successfully learned and improved!")
+    print("Model successfully learned and improved!")
 else:
-    print("⚠️ Model may need more training or parameter tuning")
+    print("Model may need more training or parameter tuning")
 
 # Create a simple plot if matplotlib is available
 try:

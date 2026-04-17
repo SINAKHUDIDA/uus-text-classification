@@ -38,14 +38,14 @@ for i, text in enumerate(texts_sent[:10]):  # Zeige nur erste 10
     confidence = pred["score"]
     print(f"Satz {i+1}: '{text[:50]}...' → Label: {predicted_label} (Konfidenz: {confidence:.3f})")
 
-print(f"\n✅ Insgesamt {len(texts_sent)} Sätze verarbeitet")
+print(f"\nInsgesamt {len(texts_sent)} Sätze verarbeitet")
 
 
-# 🔹 Entry-Level Vorhersagen (ohne Labels für Evaluation)  
+# Entry-Level Vorhersagen (ohne Labels für Evaluation)  
 df_entry = pd.read_csv(entry_path, quotechar='"', engine='python', on_bad_lines='skip')
 texts_entry = df_entry["entry_text"].tolist()
 
-print("\n🔹 Vorhersagen auf Entry-Ebene:")
+print("\n Vorhersagen auf Entry-Ebene:")
 for i, text in enumerate(texts_entry):
     if pd.isna(text) or not text or not text.strip():
         print(f"Entry {i+1}: [Leerer Text übersprungen]")
@@ -60,4 +60,4 @@ for i, text in enumerate(texts_entry):
     except Exception as e:
         print(f"Entry {i+1}: [Fehler bei Vorhersage: {str(e)[:50]}...]")
 
-print(f"\n✅ Insgesamt {len(texts_entry)} Entries verarbeitet")
+print(f"\nInsgesamt {len(texts_entry)} Entries verarbeitet")

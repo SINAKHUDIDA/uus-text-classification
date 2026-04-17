@@ -55,7 +55,7 @@ tokenizer = DistilBertTokenizerFast.from_pretrained("distilbert-base-uncased")
 def tokenize(example):
     return tokenizer(example["sentence"], truncation=True, padding="max_length")
 
-# 🟢 Tokenize before using set_format
+# Tokenize before using set_format
 train_dataset = train_dataset.map(tokenize, batched=True)
 val_dataset = val_dataset.map(tokenize, batched=True)
 
